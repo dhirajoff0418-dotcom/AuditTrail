@@ -1,0 +1,25 @@
+## Build results
+bin/
+obj/
+*.dll
+*.pdb
+*.exe
+
+## NuGet packages
+*.nupkg
+*.snupkg
+
+## Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Rider
+.idea/
+
+## User-specific files
+*.rsuser
+*.userosscache
+
