@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>Infrastructure.Auditing</id>
+    <version>1.0.0</version>
+    <authors>Your Name</authors>
+    <license type="expression">MIT</license>
+    <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+    <readme>README.md</readme>
+    <projectUrl>https://github.com/yourusername/Infrastructure.Auditing</projectUrl>
+    <description>A generic, centralized audit and change-tracking solution for .NET that automatically captures and persists entity-level changes across the application. Supports MongoDB, EF Core, and custom storage backends.</description>
+    <tags>audit auditing change-tracking mongodb ef-core entity-framework tracking audit-trail logging</tags>
+    <repository type="git" url="https://github.com/yourusername/Infrastructure.Auditing" />
+    <dependencies>
+      <group targetFramework="net9.0">
+        <dependency id="Microsoft.EntityFrameworkCore" version="9.0.0" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.EntityFrameworkCore.Relational" version="9.0.0" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Extensions.DependencyInjection.Abstractions" version="9.0.0" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Extensions.Logging.Abstractions" version="9.0.0" exclude="Build,Analyzers" />
+        <dependency id="MongoDB.Driver" version="2.28.0" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+    <frameworkReferences>
+      <group targetFramework="net9.0">
+        <frameworkReference name="Microsoft.AspNetCore.App" />
+      </group>
+    </frameworkReferences>
+  </metadata>
+  <files>
+    <file src="C:\Users\dhiraj.singh\CentralizedAuditing\Infrastructure.Auditing\bin\Release\net9.0\Infrastructure.Auditing.dll" target="lib\net9.0\Infrastructure.Auditing.dll" />
+    <file src="C:\Users\dhiraj.singh\CentralizedAuditing\Infrastructure.Auditing\README.md" target="\README.md" />
+  </files>
+</package>

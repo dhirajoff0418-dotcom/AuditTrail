@@ -1,0 +1,12 @@
+C:\Users\dhiraj.singh\CentralizedAuditing\Infrastructure.Auditing\bin\Debug\net9.0\Infrastructure.Auditing.deps.json
+C:\Users\dhiraj.singh\CentralizedAuditing\Infrastructure.Auditing\bin\Debug\net9.0\Infrastructure.Auditing.dll
+C:\Users\dhiraj.singh\CentralizedAuditing\Infrastructure.Auditing\bin\Debug\net9.0\Infrastructure.Auditing.pdb
+C:\Users\dhiraj.singh\CentralizedAuditing\Infrastructure.Auditing\obj\Debug\net9.0\Infrastructure.Auditing.csproj.AssemblyReference.cache
+C:\Users\dhiraj.singh\CentralizedAuditing\Infrastructure.Auditing\obj\Debug\net9.0\Infrastructure.Auditing.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dhiraj.singh\CentralizedAuditing\Infrastructure.Auditing\obj\Debug\net9.0\Infrastructure.Auditing.AssemblyInfoInputs.cache
+C:\Users\dhiraj.singh\CentralizedAuditing\Infrastructure.Auditing\obj\Debug\net9.0\Infrastructure.Auditing.AssemblyInfo.cs
+C:\Users\dhiraj.singh\CentralizedAuditing\Infrastructure.Auditing\obj\Debug\net9.0\Infrastructure.Auditing.csproj.CoreCompileInputs.cache
+C:\Users\dhiraj.singh\CentralizedAuditing\Infrastructure.Auditing\obj\Debug\net9.0\Infrastructure.Auditing.dll
+C:\Users\dhiraj.singh\CentralizedAuditing\Infrastructure.Auditing\obj\Debug\net9.0\refint\Infrastructure.Auditing.dll
+C:\Users\dhiraj.singh\CentralizedAuditing\Infrastructure.Auditing\obj\Debug\net9.0\Infrastructure.Auditing.pdb
+C:\Users\dhiraj.singh\CentralizedAuditing\Infrastructure.Auditing\obj\Debug\net9.0\ref\Infrastructure.Auditing.dll
